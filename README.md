@@ -15,6 +15,52 @@ Sitewise is a website auditing application designed to help organizations identi
 
 Rather than simply reporting technical errors, Sitewise focuses on translating complex findings into meaningful recommendations that support better digital experiences and informed decision-making.
 
+## Product Preview
+
+### Homepage
+
+A streamlined entry point that simplifies the website auditing process.
+
+![Sitewise Homepage](images/homepage.png)
+
+### Audit Overview
+
+An executive-level dashboard presenting key findings and website health indicators.
+
+![Sitewise Audit Overview](images/overview.png)
+
+### Link Diagnostics
+
+Detailed link validation with filtering, status indicators, and page-level findings.
+
+![Sitewise Link Diagnostics](images/links.png)
+
+### Accessibility Analysis
+
+Actionable accessibility findings designed to help users understand potential barriers and recommended improvements.
+
+![Sitewise Accessibility Analysis](images/accessibility.png)
+
+### Content & SEO
+
+Content quality, metadata, heading structure, and search optimization insights.
+
+![Sitewise Content and SEO](images/content-seo.png)
+
+### Page Inventory
+
+A centralized view of discovered pages, audit status, and readability metrics.
+
+![Sitewise Page Inventory](images/pages.png)
+
+### PDF Reporting
+
+Downloadable audit documentation designed to support stakeholder communication and remediation.
+
+![Sitewise PDF Report](images/report.png)
+
+---
+
 ## The Problem
 
 Managing a website requires continuous attention to accessibility, broken links, content quality, search engine optimization, and overall usability.
@@ -27,7 +73,7 @@ Sitewise explores a more human-centered approach to digital quality management.
 
 | Capability | Functionality |
 |---|---|
-| Link Validation | Identifies broken, working, and unverified links |
+| Link Validation | Identifies broken, working, unverified, and unchecked links |
 | Accessibility | Evaluates common accessibility barriers and provides actionable recommendations |
 | Content & SEO | Reviews metadata, heading structures, and content quality |
 | Page Inventory | Discovers and organizes website pages and audit status |
@@ -58,6 +104,7 @@ Sitewise combines web crawling, automated analysis, persistent data storage, and
 | Streamlit | Interactive application interface |
 | Beautiful Soup | HTML parsing and content extraction |
 | SQLite | Persistent scan data and audit history |
+| HTML & CSS | Custom interface styling and visual design |
 | HTTP Requests | Website retrieval and link validation |
 | Background Processing | Asynchronous crawling and scan execution |
 | PDF Generation | Downloadable audit documentation |
@@ -93,11 +140,13 @@ The project demonstrates how designers can move beyond static prototypes to deve
 
 ## Project Status
 
-**Active development | Functional prototype**
+**Active Development | Functional Prototype**
 
 Sitewise is an evolving product. Automated findings are intended to support, rather than replace, professional accessibility evaluations and manual testing.
 
 This public repository documents the product, design decisions, and technical approach. Application source code is maintained privately.
+
+---
 
 ## About the Creator
 
